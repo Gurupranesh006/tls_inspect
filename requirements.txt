@@ -1,0 +1,1 @@
+# tls_inspect has no external dependencies — Python stdlib only.
